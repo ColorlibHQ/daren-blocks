@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DAREN_VERSION', '1.0.2' );
+define( 'DAREN_VERSION', '1.0.3' );
 
 /**
  * Theme supports.
@@ -175,3 +175,5 @@ require get_template_directory() . '/inc/forms.php';
 require get_template_directory() . '/inc/woocommerce.php';
 require get_template_directory() . '/inc/scheme.php';
 require get_template_directory() . '/inc/updates.php';
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
